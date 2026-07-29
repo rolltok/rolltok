@@ -45,8 +45,7 @@ RollTok is building a unified access layer for developers who want to use availa
 
 Compatibility is tested by integration and version. A badge or example is not a promise that every model supports every capability. Check the relevant documentation before production use.
 
-<details>
-<summary>中文说明 / Chinese</summary>
+---
 
 ## 中文
 
@@ -72,8 +71,6 @@ RollTok（熔元）正在建设面向开发者的中国大模型统一接入层�
 ### 真实性原则
 
 > 标注是什么模型，实际调用就应当是什么模型；绝不掺假、绝不暗中降级、绝不未经用户明确同意静默替换模型。
-
-</details>
 
 ## Repositories
 
