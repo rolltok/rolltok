@@ -67,6 +67,7 @@ RollTok（熔元）正在建设面向开发者的中国大模型统一接入层�
 3. 按照 Quickstart 配置你的客户端或框架；
 4. 对于标记为测试中、部分兼容或暂不支持的项目，不应直接用于生产；
 5. 账户、充值和调用问题请通过产品工单或 `support@rolltok.com` 联系。
+6. 接入文档地址：[https://x07d1fsc9u.feishu.cn/wiki/Gs09wrrM2imugUkakMVcB3qOnMd](https://x07d1fsc9u.feishu.cn/wiki/Gs09wrrM2imugUkakMVcB3qOnMd)
 
 ### 真实性原则
 
